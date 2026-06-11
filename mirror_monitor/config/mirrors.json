@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-06-10",
+    "description": "Iranian-first mirror configuration for network resilience during bandwidth throttling or shutdown conditions"
+  },
+  "pip": {
+    "iranian_mirrors": [
+      {
+        "name": "Balad Mirror (ArvanCloud)",
+        "url": "https://mirror.arvancloud.ir/pypi/simple/",
+        "country": "IR",
+        "description": "ArvanCloud PyPI mirror - primary domestic source",
+        "test_endpoint": "https://mirror.arvancloud.ir/pypi/simple/requests/"
+      },
+      {
+        "name": "Sabz Mirror",
+        "url": "https://repo.sabz.dev/pypi/simple/",
+        "country": "IR",
+        "description": "Sabz.dev PyPI mirror",
+        "test_endpoint": "https://repo.sabz.dev/pypi/simple/requests/"
+      }
+    ],
+    "global_mirrors": [
+      {
+        "name": "PyPI Official",
+        "url": "https://pypi.org/simple/",
+        "country": "US",
+        "description": "Official Python Package Index",
+        "test_endpoint": "https://pypi.org/simple/requests/"
+      },
+      {
+        "name": "Tsinghua Mirror",
+        "url": "https://pypi.tuna.tsinghua.edu.cn/simple/",
+        "country": "CN",
+        "description": "Tsinghua University PyPI mirror",
+        "test_endpoint": "https://pypi.tuna.tsinghua.edu.cn/simple/requests/"
+      },
+      {
+        "name": "Aliyun Mirror",
+        "url": "https://mirrors.aliyun.com/pypi/simple/",
+        "country": "CN",
+        "description": "Alibaba Cloud PyPI mirror",
+        "test_endpoint": "https://mirrors.aliyun.com/pypi/simple/requests/"
+      }
+    ]
+  },
+  "npm": {
+    "iranian_mirrors": [
+      {
+        "name": "ArvanCloud npm Registry",
+        "url": "https://registry.npmjs.arvancloud.ir/",
+        "country": "IR",
+        "description": "ArvanCloud npm registry mirror",
+        "test_endpoint": "https://registry.npmjs.arvancloud.ir/express"
+      }
+    ],
+    "global_mirrors": [
+      {
+        "name": "npm Official",
+        "url": "https://registry.npmjs.org/",
+        "country": "US",
+        "description": "Official npm registry",
+        "test_endpoint": "https://registry.npmjs.org/express"
+      },
+      {
+        "name": "Taobao npm Mirror",
+        "url": "https://registry.npmmirror.com/",
+        "country": "CN",
+        "description": "Taobao npm registry mirror",
+        "test_endpoint": "https://registry.npmmirror.com/express"
+      }
+    ]
+  },
+  "apt": {
+    "iranian_mirrors": [
+      {
+        "name": "Aut Mirror (Amirkabir University)",
+        "url": "http://mirror.aut.ac.ir/ubuntu/",
+        "country": "IR",
+        "description": "Amirkabir University of Technology Ubuntu mirror",
+        "test_endpoint": "http://mirror.aut.ac.ir/ubuntu/dists/jammy/Release"
+      },
+      {
+        "name": "IUST Mirror",
+        "url": "http://mirror.iust.ac.ir/ubuntu/",
+        "country": "IR",
+        "description": "Iran University of Science and Technology Ubuntu mirror",
+        "test_endpoint": "http://mirror.iust.ac.ir/ubuntu/dists/jammy/Release"
+      }
+    ],
+    "global_mirrors": [
+      {
+        "name": "Ubuntu Official",
+        "url": "http://archive.ubuntu.com/ubuntu/",
+        "country": "US",
+        "description": "Official Ubuntu archive",
+        "test_endpoint": "http://archive.ubuntu.com/ubuntu/dists/jammy/Release"
+      },
+      {
+        "name": "USTC Mirror",
+        "url": "https://mirrors.ustc.edu.cn/ubuntu/",
+        "country": "CN",
+        "description": "University of Science and Technology of China Ubuntu mirror",
+        "test_endpoint": "https://mirrors.ustc.edu.cn/ubuntu/dists/jammy/Release"
+      }
+    ]
+  }
+}
